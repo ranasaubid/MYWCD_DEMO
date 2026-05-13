@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Selectors Lab</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <h1 id="lesson-title" class="title-accent">Selectors in Action</h1>
+
+      <section class="alert-card">
+        <p class="notice">This paragraph will be used for specificity checks.</p>
+      </section>
+
+      <section class="inheritance-panel">
+        <h2>Inherited text styles</h2>
+        <p>Open DevTools and inspect how font and color flow from the parent.</p>
+      </section>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Selector</th>
+            <th>Result</th>
+          </tr>
+        </thead>
+        <tbody>
+            
+          <tr>
+            <td>tag</td>
+            <td>Styles every matching element</td>
+          </tr>
+          <tr>
+            <td>class</td>
+            <td>Reusable and easy to combine</td>
+          </tr>
+          <tr>
+            <td>ID</td>
+            <td>Highly specific</td>
+          </tr>
+          <tr>
+            <td>pseudo-class</td>
+            <td>Targets a state</td>
+          </tr>
+        </tbody>
+      </table>
+     <main class="reading-page">
+  <article class="reading-card">
+    <p class="eyebrow">Chapter preview</p>
+    <h1>Typography and spacing create readability</h1>
+    <p>
+      A comfortable reading rhythm comes from deliberate font sizing, line height,
+      and predictable spacing around related content.
+    </p>
+    <div class="actions">
+      <a href="#" class="action-link">Read more</a>
+      <a href="#" class="action-link secondary-link">Download notes</a>
+    </div>
+  </article>
+
+  <section class="size-row">
+    <div class="sample-box content-box">content-box</div>
+    <div class="sample-box border-box">border-box</div>
+  </section>
+
+  <p class="status-note is-hidden">This line is removed from layout.</p>
+  <p class="status-note is-invisible">This line keeps its space but stays invisible.</p>
+</main> 
+<main class="theme-page">
+  <section class="status-stack">
+    <p class="status info">Information banners can share one token.</p>
+    <p class="status success">Success messages feel related when the hue is consistent.</p>
+    <p class="status warning">Warnings stand out without changing the layout rules.</p>
+    <p class="status error">Errors stay readable because contrast is handled once.</p>
+  </section>
+
+  <section class="feature-card">
+    <span class="badge">UI Card</span>
+    <h1>Tokens keep visual decisions consistent</h1>
+    <p>
+      This panel shares spacing, radius, border, and color values with the alerts above.
+    </p>
+  </section>
+
+  <section class="shadow-row">
+    <article class="shadow-card soft-shadow">Soft shadow</article>
+    <article class="shadow-card deep-shadow">Deep shadow</article>
+  </section>
+</main>
+    </main>
+
+  </body>
+</html>
